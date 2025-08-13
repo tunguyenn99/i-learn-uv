@@ -40,6 +40,11 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 
 ## 3️⃣ Khởi tạo dự án UV
 
+Khởi tạo dự án: 
+
+```bash
+uv init project_name
+```
 Cài các thư viện Python cần thiết:
 
 ```bash
