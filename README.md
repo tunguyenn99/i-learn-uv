@@ -55,6 +55,27 @@ uv add pandas matplotlib seaborn
 
 ---
 
+## New Project Workflow
+
+```bash
+uv init my-project
+cd my-project
+cursor .
+
+uv add openai python-dotenv fastapi
+uv add --dev ipykernel
+echo "API_KEY=your-key" > .env
+
+git init
+git add .
+git commit -m "Initial commit"
+
+# Create new repo with GitHub CLI
+gh repo create my-project --private --source=. --remote=origin --push
+```
+
+---
+
 ## 📌 Ghi chú
 
 * `gh` giúp bạn quản lý repository GitHub ngay từ terminal.
